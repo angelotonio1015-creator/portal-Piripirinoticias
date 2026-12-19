@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#b3001b">
+    <title>Notícia | Piripiri Notícias</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.1.0/build/pure-min.css" integrity="sha384-kj0X2NG2KHBie8Tq8fH1kxnyWM9XsXQpq7XdwbKmFKjwwaXGKBlB2Klu3VOltSFx" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+<header>
+    <div class="container topo">
+        <a class="logo" href="index.html">🎄 Piripiri Notícias</a>
+        <nav id="menu-nav" aria-label="Menu principal">
+            <a href="index.html" data-cat="Todas">Todas</a>
+            <a href="index.html#Cidade" data-cat="Cidade">Cidade</a>
+            <a href="index.html#Cultura" data-cat="Cultura">Cultura</a>
+            <a href="index.html#Esporte" data-cat="Esporte">Esporte</a>
+            <a href="index.html#Educação" data-cat="Educação">Educação</a>
+            <a href="about.html">Sobre</a>
+        </nav>
+        <div class="botoes">
+            <button id="botao-tema" type="button">🌙 Escuro</button>
+            <button id="botao-menu" type="button" aria-label="Abrir menu">☰</button>
+        </div>
+    </div>
+    <p class="faixa">🎄 Boas festas! O Piripiri Notícias deseja a todos um Feliz Natal 🎅</p>
+</header>
+<div id="fundo-menu"></div>
+<main class="container pagina">
+    <article id="noticia">
+        <div class="info"><span id="a-cat" class="etiqueta"></span><time id="a-data"></time></div>
+        <h1 id="a-titulo"></h1>
+        <p id="a-autor" class="autor"></p>
+        <p id="a-subtitulo" class="subtitulo"></p>
+        <img id="a-img" class="capa" alt="" referrerpolicy="no-referrer">
+        <div id="a-texto"></div>
+        <section>
+            <h2>Comentários</h2>
+            <form id="form-comentario" class="pure-form pure-form-stacked">
+                <label for="c-nome">Nome</label><input id="c-nome" type="text" placeholder="Seu nome">
+                <label for="c-texto">Comentário</label><textarea id="c-texto" rows="3" placeholder="Escreva seu comentário"></textarea>
+                <button class="pure-button pure-button-primary" type="submit">Comentar</button>
+                <button class="pure-button" type="button" id="remover-comentario">Remover o último</button>
+            </form>
+            <ul id="lista-comentarios" class="comentarios"></ul>
+        </section>
+    </article>
+    <aside>
+        <section><h2>Notícias relacionadas</h2><ul id="relacionadas"></ul></section>
+        <section><h2>Publicidade</h2><a class="anuncio" href="about.html#fale-conosco"><img src="https://static.wixstatic.com/media/c9c53b_7d8527d3044a463a9615c9f10f309ab9~mv2.jpeg/v1/fill/w_1280,h_960,al_c,q_85,enc_auto/c9c53b_7d8527d3044a463a9615c9f10f309ab9~mv2.jpeg" alt="Publicidade: Mercadinho Central" referrerpolicy="no-referrer"></a></section>
+    </aside>
+</main>
+<footer>
+    <div class="container colunas">
+        <section><h3>Piripiri Notícias</h3><p>Portal de notícias da cidade de Piripiri, Piauí.</p></section>
+        <section><h3>Links rápidos</h3><ul><li><a href="index.html">Início</a></li><li><a href="about.html">Sobre o portal</a></li><li><a href="about.html#fale-conosco">Fale conosco</a></li></ul></section>
+        <section><h3>Contato</h3><p><a href="mailto:angelotonio1015@gmail.com">angelotonio1015@gmail.com</a></p></section>
+    </div>
+    <p class="direitos">Grupo G (Pure CSS) · Ângelo Antônio, Icaro Rafael e João Pedro · 1° INFO "A" · IFPI Campus Piripiri</p>
+    <p class="direitos">© 2026 Piripiri Notícias. Feliz Natal e boas festas! Todos os direitos reservados.</p>
+</footer>
+<div id="aviso"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

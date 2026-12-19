@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#b3001b">
+    <title>Piripiri Notícias</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/purecss@3.1.0/build/pure-min.css" integrity="sha384-kj0X2NG2KHBie8Tq8fH1kxnyWM9XsXQpq7XdwbKmFKjwwaXGKBlB2Klu3VOltSFx" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+<header>
+    <div class="container topo">
+        <a class="logo" href="index.html">🎄 Piripiri Notícias</a>
+        <nav id="menu-nav" aria-label="Menu principal">
+            <a href="index.html" data-cat="Todas">Todas</a>
+            <a href="index.html#Cidade" data-cat="Cidade">Cidade</a>
+            <a href="index.html#Cultura" data-cat="Cultura">Cultura</a>
+            <a href="index.html#Esporte" data-cat="Esporte">Esporte</a>
+            <a href="index.html#Educação" data-cat="Educação">Educação</a>
+            <a href="about.html">Sobre</a>
+        </nav>
+        <div class="botoes">
+            <button id="botao-tema" type="button">🌙 Escuro</button>
+            <button id="botao-menu" type="button" aria-label="Abrir menu">☰</button>
+        </div>
+    </div>
+    <p class="faixa">🎄 Boas festas! O Piripiri Notícias deseja a todos um Feliz Natal 🎅</p>
+</header>
+<div id="fundo-menu"></div>
+<main class="container">
+    <section class="carrossel" aria-label="Manchetes em destaque">
+        <a id="carrossel-link" href="article.html"><img id="carrossel-img" alt="" referrerpolicy="no-referrer"></a>
+        <div class="legenda"><h2 id="carrossel-titulo"></h2></div>
+        <div class="bolinhas"></div>
+    </section>
+
+    <div class="pagina">
+        <section id="noticias" aria-label="Notícias">
+            <h2>Últimas notícias</h2>
+            <div id="grade" class="grade"></div>
+        </section>
+
+        <aside>
+            <section><h2>Publicidade</h2><a class="anuncio" href="about.html#fale-conosco"><img src="https://static.wixstatic.com/media/c9c53b_7d8527d3044a463a9615c9f10f309ab9~mv2.jpeg/v1/fill/w_1280,h_960,al_c,q_85,enc_auto/c9c53b_7d8527d3044a463a9615c9f10f309ab9~mv2.jpeg" alt="Publicidade: Mercadinho Central" referrerpolicy="no-referrer"></a><a class="anuncio" href="about.html#fale-conosco"><img src="https://papelariapirilampo.pt/wp-content/uploads/2016/02/papelaria1.jpg" alt="Publicidade: Papelaria" referrerpolicy="no-referrer"></a></section>
+            <section><h2>Tempo em Piripiri</h2><p>☀️ <strong>33 °C</strong>, parcialmente nublado<br>Mín. 24 °C · Máx. 35 °C<br>Chance de chuva: 20%</p></section>
+            <section>
+                <div class="abas">
+                    <button type="button" class="aba ativa" data-lista="lista1">Mais Lidas</button>
+                    <button type="button" class="aba" data-lista="lista2">Últimas Hora</button>
+                </div>
+                <ol id="lista1"></ol>
+                <ol id="lista2" hidden></ol>
+            </section>
+            <section>
+                <h2>Publique uma notícia</h2>
+                <form id="form-noticia" class="pure-form pure-form-stacked">
+                    <label for="n-titulo">Título</label><input id="n-titulo" type="text" placeholder="Título da notícia">
+                    <label for="n-autor">Seu nome (autor)</label><input id="n-autor" type="text" placeholder="Seu nome">
+                    <label for="n-cat">Editoria</label>
+                    <select id="n-cat"><option>Cidade</option><option>Cultura</option><option>Esporte</option><option>Educação</option></select>
+                    <label for="n-texto">Texto</label><textarea id="n-texto" rows="4" placeholder="Escreva a notícia"></textarea>
+                    <label for="n-img">Link da imagem (opcional)</label><input id="n-img" type="text" placeholder="https://...">
+                    <button class="pure-button pure-button-primary" type="submit">Publicar</button>
+                    <button class="pure-button" type="button" id="remover-noticia">Remover a última</button>
+                </form>
+            </section>
+        </aside>
+    </div>
+</main>
+<footer>
+    <div class="container colunas">
+        <section><h3>Piripiri Notícias</h3><p>Portal de notícias da cidade de Piripiri, Piauí.</p></section>
+        <section><h3>Links rápidos</h3><ul><li><a href="index.html">Início</a></li><li><a href="about.html">Sobre o portal</a></li><li><a href="about.html#fale-conosco">Fale conosco</a></li></ul></section>
+        <section><h3>Contato</h3><p><a href="mailto:angelotonio1015@gmail.com">angelotonio1015@gmail.com</a></p></section>
+    </div>
+    <p class="direitos">Grupo G (Pure CSS) · Ângelo Antônio, Icaro Rafael e João Pedro · 1° INFO "A" · IFPI Campus Piripiri</p>
+    <p class="direitos">© 2026 Piripiri Notícias. Feliz Natal e boas festas! Todos os direitos reservados.</p>
+</footer>
+<div id="aviso"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
